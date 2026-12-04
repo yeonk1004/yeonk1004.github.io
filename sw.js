@@ -1,4 +1,4 @@
-const V='gf-1796350938',F=['./','design.css','manifest.json','icon-180.png','icon-192.png','icon-512.png','model.json','model.onnx','ort/ort.wasm.min.js','ort/ort-wasm.js','ort/ort-wasm-simd-threaded.wasm'];
+const V='gf-1796354411',F=['./','design.css','manifest.json','icon-180.png','icon-192.png','icon-512.png','model.json','model.onnx','ort/ort.wasm.min.js','ort/ort-wasm.js','ort/ort-wasm-simd-threaded.wasm'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('gf-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 // 화면은 인터넷이 되면 새것, 안 되면 저장된 것. 나머지 큰 파일은 저장된 것 먼저
