@@ -720,3 +720,26 @@ body {
   display:block;
   margin-top:5px;
 }
+
+/* 작물 고르기 버튼 */
+.chips {
+  display:flex;
+  gap:6px;
+  margin:6px 0 14px;
+}
+.chips button {
+  flex:1;
+  min-width:0;
+  padding:11px 2px;
+  font-size:14px;
+  white-space:nowrap;
+}
+.chips button.on,.hero .chips button.on {
+  background:#d9f4a5;
+  border-color:#d9f4a5;
+  color:#173e31;
+}
+.chipTitle {
+  margin:10px 0 0;
+  font-size:14px;
+}
